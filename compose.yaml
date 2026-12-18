@@ -1,0 +1,10 @@
+services:
+  practica:
+    build: .
+    image: git-practica
+    container_name: git-practica
+    hostname: practica
+    stdin_open: true   # equivale a -i
+    tty: true          # equivale a -t (mantiene bash vivo con "up -d")
+    volumes:
+      - ./practica:/practica   # tu trabajo se guarda en la carpeta "practica" del portatil
