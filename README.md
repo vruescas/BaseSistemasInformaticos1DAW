@@ -24,7 +24,7 @@ Necesitas Docker y una cuenta de GitHub. No hace falta instalar Git.
 
 > En portátiles compartidos, ejecuta `gh auth logout` antes de irte y borra la carpeta `practica/` si no es tu equipo.
 
-## Para el profesor (puesta en marcha, una vez)
+## Profesor (puesta en marcha, una vez)
 
 1. Crea en GitHub un repositorio **público** llamado `si1daw-material` y sube todo esto.
 2. Sustituye `TU_USUARIO_GITHUB` en `compose.yaml` (2 sitios) por tu usuario.
